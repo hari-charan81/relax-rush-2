@@ -1,0 +1,6 @@
+{
+  "name": "REFLEX RUSH",
+  "description": "How Fast Can You React? Pop 5 fruits as fast as you can in this colourful arcade reaction-speed game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
